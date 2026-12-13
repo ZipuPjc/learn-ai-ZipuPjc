@@ -1,5 +1,18 @@
 # Git 完整使用手册
 
+## 后缀
+
+- `v`：--verbose，git remote -v，查看远程仓库地址
+- `-m`：--message，git commit -m "提交信息"，添加提交备注
+- `-u`：--set-upstream，git push -u origin main，绑定本地分支与远程分支
+- `-a`：--all，git commit -a，自动提交已跟踪文件（不含新建文件）
+- `-f`：--force，git push -f，强制推送（谨慎使用）
+- `-b`：--branch，git checkout -b 新分支名，创建并切换分支
+- `-n`：--dry-run，git add -n，模拟执行，只预览不实际操作
+- `-q`：--quiet，git clone -q，静默模式，减少输出
+- `-t`：--track，git checkout --track origin / 分支名，检出并跟踪远程分支
+- `-d`：--delete，git branch -d 分支名，删除本地分支
+
 ## 基础配置
 
 ```
