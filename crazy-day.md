@@ -6,6 +6,14 @@
 
 
 [GitHub](https://github.com "代码托管平台")
+ ```bash 
+# git命令行：
+cd ~/
+git status
+git add crazy-day.md
+git commit -m ":smile:"
+git push learn-ai
+```
 
 `代码块`
 ```python
