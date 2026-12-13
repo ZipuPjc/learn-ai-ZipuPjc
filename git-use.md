@@ -2,7 +2,7 @@
 
 ## 后缀
 
-- `v`：--verbose，git remote -v，查看远程仓库地址
+- `-v`：--verbose，git remote -v，查看远程仓库地址
 - `-m`：--message，git commit -m "提交信息"，添加提交备注
 - `-u`：--set-upstream，git push -u origin main，绑定本地分支与远程分支
 - `-a`：--all，git commit -a，自动提交已跟踪文件（不含新建文件）
@@ -125,6 +125,9 @@ git remote add origin https://xxx.git
 
 # 修改远程地址
 git remote set-url origin https://new-url.git
+
+# 换成SSH密钥
+git remote set-url learn-ai git@github.com:ZipuPjc/learn-ai-ZipuPjc.git
 
 # 拉取远程更新（不自动合并）
 git fetch origin
